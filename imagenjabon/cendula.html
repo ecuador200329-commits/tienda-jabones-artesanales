@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jabón Suave de Caléndula | [Perfumes y Aromas]</title>
+    <style>
+        /* Paleta de Colores de la Marca (Definiciones para CSS) */
+        :root {
+            --color-principal: #4E7C5D; /* Verde Bosque */
+            --color-acento: #E59560; /* Terracota / Melocotón */
+            --color-texto: #8C4F4E; /* Marrón Suave para precios */
+            --color-fondo: #FBF8F1; /* Blanco Roto Suave */
+            --color-negro: #333;
+        }
+
+        /* Estilos Generales */
+        body { font-family: "Georgia", serif; margin: 0; padding: 0; background-color: var(--color-fondo); }
+        
+        /* Encabezado y Navegación */
+        header { background-color: var(--color-principal); color: white; padding: 15px; text-align: center; }
+        header a { color: white; margin: 0 10px; text-decoration: none; }
+        
+        /* Contenedor del Producto */
+        .producto-container { 
+            display: flex; 
+            max-width: 1000px; 
+            margin: 40px auto; 
+            background-color: white; 
+            padding: 20px; 
+            border-radius: 8px; 
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.05);
+        }
+
+        .imagen-producto { flex: 1; padding: 15px; }
+        /* AQUI ESTÁ LA IMAGEN - MUY IMPORTANTE */
+        .imagen-producto img { max-width: 100%; height: auto; border-radius: 4px; } 
+
+        .detalles-producto { flex: 2; padding: 15px; }
+
+        .precio { font-size: 2em; color: var(--color-texto); margin-bottom: 20px; }
+
+        /* Estilo del Botón */
+        button { 
+            background-color: var(--color-acento); 
+            color: white; 
+            border: none; 
+            padding: 12px 25px; 
+            border-radius: 5px; 
+            cursor: pointer; 
+            font-size: 1.1em;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #C97A47; /* Tono más oscuro al pasar el mouse */
+        }
+        
+        /* Pie de Página */
+        footer { background-color: var(--color-negro); color: white; text-align: center; padding: 20px; margin-top: 40px; }
+        footer a { color: var(--color-acento); text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>[Perfumes y Aromas] - Jabones Artesanales</h1>
+        <nav>
+    <a href="jabones_y_perfumes.html" style="color: white; margin: 0 10px;">Inicio</a> |
+    <a href="jabones_y_perfumes.html" style="color: white; margin: 0 10px;">Todos los Jabones</a> |
+    <a href="#" style="color: white; margin: 0 10px;">Contacto</a>
+</nav>
+    </header>
+
+    <main class="producto-container">
+        
+        <div class="imagen-producto">
+            <img src="Fotojabones/cendula.jpeg" alt="Jabón Suave de Caléndula">
+
+        </div>
+
+        <div class="detalles-producto">
+            <h2>Jabón Suave de Caléndula y Manteca de Karité</h2>
+            <p class="precio">$10.00 USD</p>
+            
+            <h3>Descripción</h3>
+            <p>El jabón más delicado de nuestra colección. La caléndula es conocida por sus propiedades calmantes y curativas. Ideal para pieles muy sensibles o irritadas. Nutre e hidrata profundamente con su base de manteca de karité.</p>
+            
+            <h3>Ingredientes Clave</h3>
+            <ul>
+                <li>Extracto de Caléndula (orgánico)</li>
+                <li>Manteca de Karité (puro)</li>
+                <li>Aceite de Almendras Dulces</li>
+                <li>Miel de Abeja (humectante natural)</li>
+            </ul>
+            
+            <p>Peso: 100g</p>
+
+            <button onclick="alert('¡Producto añadido al carrito!');">
+                Añadir al Carrito
+            </button>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 [Perfumes y Aromas]. Todos los derechos reservados.</p>
+        <p>Síguenos en <a href="#">Instagram</a> | <a href="#">Facebook</a></p>
+        <p>Políticas: Envíos | Devoluciones | Privacidad</p>
+    </footer>
+
+</body>
+</html>

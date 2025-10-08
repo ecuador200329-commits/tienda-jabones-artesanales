@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jabones y Perfumes Artesanales | [Perfumes y Aromas]</title>
+    <style>
+        /* Paleta de Colores de la Marca */
+        :root {
+            --color-principal: #4E7C5D; /* Verde Bosque */
+            --color-acento: #E59560; /* Terracota / Melocotón */
+            --color-texto: #8C4F4E; /* Marrón Suave para precios */
+            --color-fondo: #FBF8F1; /* Blanco Roto Suave */
+            --color-negro: #333;
+        }
+
+        /* Estilos Generales */
+        body { font-family: "Georgia", serif; margin: 0; padding: 0; background-color: var(--color-fondo); }
+        
+        /* Encabezado y Navegación */
+        header { background-color: var(--color-principal); color: white; padding: 15px; text-align: center; }
+        header a { color: white; margin: 0 10px; text-decoration: none; }
+        
+        /* Contenedor Principal de Contenido (Donde se insertará todo) */
+        #contenido-principal {
+            min-height: 600px; 
+            padding-bottom: 50px;
+        }
+
+        /* --- ESTILOS DE INICIO Y CATÁLOGO --- */
+        .seccion { max-width: 1000px; margin: 40px auto; padding: 30px; background-color: white; border-radius: 8px; box-shadow: 0 0 5px rgba(0, 0, 0, 0.05); text-align: center; }
+        .seccion h2 { color: var(--color-principal); border-bottom: 2px solid var(--color-acento); padding-bottom: 10px; margin-bottom: 20px; }
+        .seccion p { line-height: 1.6; color: var(--color-negro); }
+        
+        .btn-catalogo { 
+            background-color: var(--color-acento); 
+            color: white; 
+            padding: 15px 30px; 
+            border-radius: 5px; 
+            font-size: 1.2em; 
+            text-decoration: none; 
+            display: inline-block; 
+            margin-top: 25px; 
+            transition: background-color 0.3s; 
+        }
+        .btn-catalogo:hover { background-color: #C97A47; }
+
+        .catalogo-grid { max-width: 1200px; margin: 40px auto; padding: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+        .item { background-color: white; border-radius: 8px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; padding: 20px; transition: transform 0.3s; }
+        .item img { width: 100%; max-width: 250px; height: auto; border-radius: 4px; margin-bottom: 15px; }
+        .item h3 { color: var(--color-principal); margin-bottom: 5px;}
+        .item p { color: var(--color-texto); font-weight: bold; margin-top: 5px; }
+        .item a { background-color: var(--color-acento); color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none; display: block; margin-top: 15px; transition: background-color 0.3s; }
+        .item a:hover { background-color: #C97A47;}
+        /* --- FIN ESTILOS --- */
+
+        /* Pie de Página */
+        footer { background-color: var(--color-negro); color: white; text-align: center; padding: 20px; margin-top: 40px; }
+        footer a { color: var(--color-acento); text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>[Perfumes y Aromas] - Jabones Artesanales</h1>
+        <nav>
+            <a href="#" onclick="cargarContenido('inicio')" style="color: white; margin: 0 10px;">Inicio</a> |
+            <a href="#" onclick="cargarContenido('catalogo')" style="color: white; margin: 0 10px;">Todos los Jabones</a> |
+            <a href="#" style="color: white; margin: 0 10px;">Contacto</a>
+        </nav>
+    </header>
+
+    <div id="contenido-principal">
+        </div>
+
+    <footer>
+        <p>&copy; 2025 [Perfumes y Aromas]. Todos los derechos reservados.</p>
+        <p>Síguenos en <a href="#">Instagram</a> | <a href="#">Facebook</a></p>
+        <p>Políticas: Envíos | Devoluciones | Privacidad</p>
+    </footer>
+
+    <script>
+        // Objeto que contiene el HTML de las diferentes páginas
+        const contenido = {
+            'inicio': `
+                <main class="seccion">
+                    <h2>El Arte de Cuidarte: Nuestro Proceso Artesanal</h2>
+                    <p>
+                        Utilizamos el tradicional **método de glicerina** (Melt & Pour) que nos permite trabajar con bases de alta calidad ya saponificadas, asegurando un producto final suave, seguro y con un pH neutro.
+                    </p>
+                    <p>
+                        **Proceso Breve:** 1. La base de glicerina se funde lentamente. 2. Añadimos nuestros aceites esenciales puros, extractos botánicos y colorantes naturales. 3. Se vierte en moldes y se deja curar. Este proceso garantiza que conserven todas sus propiedades humectantes, dejando tu piel suave e hidratada.
+                    </p>
+                    <a href="#" onclick="cargarContenido('catalogo')" class="btn-catalogo">
+                        Ver Todos Nuestros Jabones
+                    </a>
+                </main>
+                <section class="seccion">
+                    <h2>Nuestra Filosofía: Natural y Sostenible</h2>
+                    <p>
+                        En **[Perfumes y Aromas]**, cada jabón es una pequeña obra de arte hecha a mano. Nuestro compromiso es crear productos que sean **amables con tu piel y con el planeta**, usando solo los mejores ingredientes botánicos para una experiencia de lujo, natural y sostenible.
+                    </p>
+                </section>
+            `,
+            'catalogo': `
+                <div class="catalogo-grid">
+                    
+                    <div class="item">
+                        <img src="Fotolabones/carbon.jpeg" alt="Jabón de Carbón Activado">
+                        <h3>Jabón Purificante de Carbón</h3>
+                        <p>$13.00 USD</p>
+                        <a href="Carbon.html">Ver Detalles</a>
+                    </div>
+                    
+                    <div class="item">
+                        <img src="Fotolabones/citrico.jpeg" alt="Jabón Cítrico Energizante">
+                        <h3>Jabón Cítrico y Menta</h3>
+                        <p>$11.50 USD</p>
+                        <a href="citricos.html">Ver Detalles</a>
+                    </div>
+
+                    <div class="item">
+                        <img src="Fotolabones/cendula.jpeg" alt="Jabón Suave de Caléndula">
+                        <h3>Jabón Suave de Caléndula</h3>
+                        <p>$10.00 USD</p>
+                        <a href="cendula.html">Ver Detalles</a>
+                    </div>
+                </div>
+            `
+        };
+
+        // Función que inserta el contenido HTML en el div principal
+        function cargarContenido(pagina) {
+            document.getElementById('contenido-principal').innerHTML = contenido[pagina];
+        }
+
+        // Carga la página de inicio por defecto al abrir el archivo
+        window.onload = function() {
+            cargarContenido('inicio');
+        };
+    </script>
+</body>
+</html>

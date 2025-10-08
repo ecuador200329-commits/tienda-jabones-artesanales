@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Jabones Artesanales | [Perfumes y Aromas]</title>
+    <style>
+        /* Paleta de Colores de la Marca */
+        :root {
+            --color-principal: #4E7C5D; /* Verde Bosque */
+            --color-acento: #E59560; /* Terracota / Melocotón */
+            --color-texto: #8C4F4E; /* Marrón Suave para precios */
+            --color-fondo: #FBF8F1; /* Blanco Roto Suave */
+            --color-negro: #333;
+        }
+
+        /* Estilos Generales */
+        body { font-family: "Georgia", serif; margin: 0; padding: 0; background-color: var(--color-fondo); }
+        
+        /* Encabezado y Navegación */
+        header { background-color: var(--color-principal); color: white; padding: 15px; text-align: center; }
+        header a { color: white; margin: 0 10px; text-decoration: none; }
+        
+        /* Contenedor principal de la cuadrícula */
+        .catalogo-grid { 
+            max-width: 1200px; 
+            margin: 40px auto; 
+            padding: 20px; 
+            display: grid; 
+            /* Se ajusta para 3 productos, pero sigue siendo flexible */
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+            gap: 30px; 
+        }
+        
+        /* Estilo de cada Tarjeta de Producto */
+        .item { 
+            background-color: white; 
+            border-radius: 8px; 
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+            text-align: center; 
+            padding: 20px; 
+            transition: transform 0.3s;
+        }
+        .item:hover {
+            transform: translateY(-5px); 
+        }
+
+        .item img { 
+            width: 100%; 
+            max-width: 250px; 
+            height: auto; 
+            border-radius: 4px; 
+            margin-bottom: 15px; 
+        }
+        .item h3 { color: var(--color-principal); margin-bottom: 5px;}
+        .item p { color: var(--color-texto); font-weight: bold; margin-top: 5px; }
+
+        .item a { 
+            background-color: var(--color-acento); 
+            color: white; 
+            border: none; 
+            padding: 10px 20px; 
+            border-radius: 5px; 
+            text-decoration: none; 
+            display: block; 
+            margin-top: 15px; 
+            transition: background-color 0.3s;
+        }
+        .item a:hover {
+            background-color: #C97A47;
+        }
+        
+        /* Pie de Página */
+        footer { background-color: var(--color-negro); color: white; text-align: center; padding: 20px; margin-top: 40px; }
+        footer a { color: var(--color-acento); text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>[Perfumes y Aromas] - Jabones Artesanales</h1>
+        <nav>
+            <a href="index.html" style="color: white; margin: 0 10px;">Inicio</a> |
+            <a href="catalogo.html" style="color: white; margin: 0 10px;">Todos los Jabones</a> |
+            <a href="#" style="color: white; margin: 0 10px;">Contacto</a>
+        </nav>
+    </header>
+
+    <div class="catalogo-grid">
+        
+        <div class="item">
+            <img src="Fotojabones/carbon.jpeg" alt="Jabón de Carbón Activado">
+            <h3>Jabón Purificante de Carbón</h3>
+            <p>$13.00 USD</p>
+            <a href="carbon.html">Ver Detalles</a>
+        </div>
+        
+        <div class="item">
+            <img src="Fotojabones/citricos.jpeg" alt="Jabón Cítrico Energizante">
+            <h3>Jabón Cítrico y Menta</h3>
+            <p>$11.50 USD</p>
+            <a href="Citricos.html">Ver Detalles</a>
+        </div>
+
+        <div class="item">
+            <img src="Fotojabones/cendula.jpeg" alt="Jabón Suave de Caléndula">
+            <h3>Jabón Suave de Caléndula</h3>
+            <p>$10.00 USD</p>
+            <a href="cendula.html">Ver Detalles</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 [Perfumes y Aromas]. Todos los derechos reservados.</p>
+        <p>Síguenos en <a href="#">Instagram</a> | <a href="#">Facebook</a></p>
+        <p>Políticas: Envíos | Devoluciones | Privacidad</p>
+    </footer>
+
+</body>
+</html>
